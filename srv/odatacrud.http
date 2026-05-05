@@ -1,0 +1,17 @@
+
+GET http://localhost:4004/odata/v4/books-srv/BookSet
+
+###
+GET http://localhost:4004/odata/v4/books-srv/BookSet(11111111-1111-1111-1111-111111111111)
+
+###
+POST http://localhost:4004/odata/v4/books-srv/BookSet
+Content-Type:  application/json
+
+{
+  "title": "Domain Driven Design",
+  "author": "Eric Evans",
+  "price": 720.50,
+  "publishedDate": "2003-08-30T00:00:00Z",
+  "digitalcopy": true
+}
